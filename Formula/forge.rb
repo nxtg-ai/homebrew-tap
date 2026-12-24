@@ -1,26 +1,26 @@
 class Forge < Formula
   desc "Universal orchestration engine for AI-powered development"
   homepage "https://github.com/nxtg-ai/forge-orchestrator"
-  version "1.8.5"
+  version "1.8.6"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/nxtg-ai/forge-orchestrator/releases/download/v#{version}/forge-macos-aarch64.tar.gz"
-      sha256 "36f40b0c0a05117c6101907101db8f3ad33e4ea14d9abc5c13f9416be41fc562"
+      sha256 "395884d834b6f77a9fa9547be9ea02fabc7bca923b56317699a18313290a3113"
     else
       url "https://github.com/nxtg-ai/forge-orchestrator/releases/download/v#{version}/forge-macos-x86_64.tar.gz"
-      sha256 "a5eba60110df6b917b8da7138d856f2ed8f25efb83e7c8c3433e8de8bd1041c2"
+      sha256 "67941a5a3dffec73fa49caf1d9f9d7e7f2623f2f62d8c59aa1fa9d0030b38808"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/nxtg-ai/forge-orchestrator/releases/download/v#{version}/forge-linux-aarch64.tar.gz"
-      sha256 "fb807140bad93fe66ecfe4fe508ccadc9c69cb2c30dfa6b4e7dc834b758d7029"
+      sha256 "4e2584ba9c1997c70b51908bad2d91c2ed1a1e15fe9b1da31bdf0e479bc03325"
     else
       url "https://github.com/nxtg-ai/forge-orchestrator/releases/download/v#{version}/forge-linux-x86_64.tar.gz"
-      sha256 "45571eefca4f2a761b054054597f192fe96d354ce4aaf838083a868b50795bb4"
+      sha256 "95c35b1a7119dd6afb5bb797366bc7a632f3af94e437b3611ea9f00e3da9e548"
     end
   end
 
